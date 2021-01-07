@@ -1,6 +1,6 @@
 #Download Orchestrator Database Maintenance Solution
 
-All **Cleanup** and **Archive** objects can be downloaded separatly or together from the [Orchestrator-DB-Maintenance]() folder.
+All **Cleanup** and **Archive** objects can be downloaded separatly or together from the [Orchestrator-DB-Maintenance](../tree/master/Orchestrator-DB-Maintenance) folder.
 
 ## Maintenance Solution
 
@@ -9,7 +9,7 @@ All **Cleanup** and **Archive** objects can be downloaded separatly or together 
 > coming soon...
 
 #### Cleanup Only
-> [Orchestrator-DB-Maintenance_Cleanup-All.sql](/Orchestrator-DB-Maintenance/Orchestrator-DB-Maintenance_Cleanup-All.sql)
+> [Orchestrator-DB-Maintenance_Cleanup-All.sql](../tree/master/Orchestrator-DB-Maintenance/Orchestrator-DB-Maintenance_Cleanup-All.sql)
 
 #### Archive Only
 
